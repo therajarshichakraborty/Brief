@@ -28,7 +28,10 @@ export default defineConfig([
     ...shared,
     entry: { index: "vercel-entry.ts" },
     outDir: "build",
-    noExternal: [/.*/],
+    // Everything except express, which stays a real import: Vercel's Express preset rejects an
+    // entrypoint whose source doesn't import express. Express and its dependencies are CommonJS
+    // all the way down, so loading it from node_modules is safe.
+    noExternal: [/^(?!express$)/],
     banner: { js: VERCEL_BANNER },
     // Node ignores source maps unless started with --enable-source-maps, so don't ship them.
     sourcemap: false,
