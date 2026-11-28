@@ -1,4 +1,5 @@
-import type { JSDOM as JSDOMType } from "jsdom";
+import { Readability } from "@mozilla/readability";
+import { parseHTML } from "linkedom";
 import { fetchText } from "./http";
 import { isBengali, normalizeWhitespace } from "./text";
 import { resolveUrl } from "./url";
@@ -29,18 +30,15 @@ function readMetaImage(document: Document, baseUrl: string): string | null {
   return null;
 }
 
-// jsdom and Readability are heavy and pull in a deep dependency tree, so they are loaded on first
-// use rather than at boot: routes that never extract articles (health, auth, feed) don't pay for
-// them, and a problem loading them can't crash the whole serverless function on startup.
-let domLibs: Promise<[typeof import("jsdom"), typeof import("@mozilla/readability")]> | undefined;
-function loadDomLibs() {
-  domLibs ??= Promise.all([import("jsdom"), import("@mozilla/readability")]);
-  return domLibs;
+// linkedom rather than jsdom: it's pure JavaScript, so the Vercel build can bundle it. jsdom reads
+// files from its own install directory and require()s ES modules, which Vercel's runtime rejects.
+function parseDocument(html: string): Document {
+  return parseHTML(html).document as unknown as Document;
 }
 
-function toParagraphText(JSDOM: typeof JSDOMType, contentHtml: string): string {
-  const fragment = JSDOM.fragment(contentHtml);
-  return [...fragment.querySelectorAll(BLOCK_SELECTOR)]
+function toParagraphText(contentHtml: string): string {
+  const { body } = parseDocument(`<!doctype html><html><body>${contentHtml}</body></html>`);
+  return [...body.querySelectorAll(BLOCK_SELECTOR)]
     .filter((block) => !block.querySelector(BLOCK_SELECTOR))
     .map((block) => normalizeWhitespace(block.textContent ?? ""))
     .filter(Boolean)
@@ -57,14 +55,8 @@ export async function extractArticle(url: string): Promise<ExtractedArticle> {
     accept: ARTICLE_ACCEPT,
   });
 
-  const [{ JSDOM, VirtualConsole }, { Readability }] = await loadDomLibs();
-  const dom = new JSDOM(html.replace(NON_CONTENT_TAGS, ""), { url, virtualConsole: new VirtualConsole() });
-  try {
-    const { document } = dom.window;
-    const imageUrl = readMetaImage(document, url);
-    const parsed = new Readability(document).parse();
-    return { text: parsed?.content ? toParagraphText(JSDOM, parsed.content) : "", imageUrl };
-  } finally {
-    dom.window.close();
-  }
+  const document = parseDocument(html.replace(NON_CONTENT_TAGS, ""));
+  const imageUrl = readMetaImage(document, url);
+  const parsed = new Readability(document).parse();
+  return { text: parsed?.content ? toParagraphText(parsed.content) : "", imageUrl };
 }
