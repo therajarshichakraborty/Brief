@@ -1,0 +1,814 @@
+
+Search logs...
+Time
+Source
+Message
+Nov 29 00:25:04.05
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:25:01.02
+/api/health
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:52.18
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:47.96
+/api/health
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:11.92
+/
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:11.37
+/
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:11.22
+/
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:11.11
+/favicon.png
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:24:10.52
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:21:49.62
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:21:49.45
+/favicon.png
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:21:49.14
+/
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:16:49.52
+/
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:16:49.45
+/favicon.ico
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:16:49.14
+/favicon.png
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:14:15.97
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:14:12.81
+/api/health
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:13:46.53
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:13:44.14
+/api/health
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:13:37.56
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:13:34.77
+/api/health
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:12:19.68
+/favicon.ico
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:12:16.76
+/
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:11:53.17
+/
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:11:52.56
+/
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:11:52.39
+/
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:11:52.33
+/
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:11:51.96
+/favicon.ico
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'commercial/2025' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+Nov 29 00:11:51.21
+/favicon.png
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+ 
+[tls-profile] applied 'aws' -> /var/runtime/tls-profiles/commercial-2025.conf
+ 
+Error [ERR_REQUIRE_ESM]: require() of ES Module /var/task/node_modules/.pnpm/@exodus+bytes@1.16.0_@noble+hashes@2.4.0/node_modules/@exodus/bytes/encoding-lite.js from /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js not supported.
+ 
+Instead change the require of encoding-lite.js in /var/task/node_modules/.pnpm/html-encoding-sniffer@7.0.0_@noble+hashes@2.4.0/node_modules/html-encoding-sniffer/lib/html-encoding-sniffer.js to a dynamic import() which is available in all CommonJS modules.
+ 
+    at /opt/rust/nodejs.js:2:15176
+ 
+    at Module.Zo (/opt/rust/nodejs.js:2:15554)
+ 
+    at e.<computed>.St._load (/opt/rust/nodejs.js:2:15146)
+ 
+    at a (/opt/rust/bytecode.js:2:1127) {
+ 
+  code: 'ERR_REQUIRE_ESM'
+ 
+}
+ 
+Node.js process exited with exit status: 1. The logs above can help with debugging the issue.

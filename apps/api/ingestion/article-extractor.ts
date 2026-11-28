@@ -1,5 +1,4 @@
-import { Readability } from "@mozilla/readability";
-import { JSDOM, VirtualConsole } from "jsdom";
+import type { JSDOM as JSDOMType } from "jsdom";
 import { fetchText } from "./http";
 import { isBengali, normalizeWhitespace } from "./text";
 import { resolveUrl } from "./url";
@@ -30,7 +29,16 @@ function readMetaImage(document: Document, baseUrl: string): string | null {
   return null;
 }
 
-function toParagraphText(contentHtml: string): string {
+// jsdom and Readability are heavy and pull in a deep dependency tree, so they are loaded on first
+// use rather than at boot: routes that never extract articles (health, auth, feed) don't pay for
+// them, and a problem loading them can't crash the whole serverless function on startup.
+let domLibs: Promise<[typeof import("jsdom"), typeof import("@mozilla/readability")]> | undefined;
+function loadDomLibs() {
+  domLibs ??= Promise.all([import("jsdom"), import("@mozilla/readability")]);
+  return domLibs;
+}
+
+function toParagraphText(JSDOM: typeof JSDOMType, contentHtml: string): string {
   const fragment = JSDOM.fragment(contentHtml);
   return [...fragment.querySelectorAll(BLOCK_SELECTOR)]
     .filter((block) => !block.querySelector(BLOCK_SELECTOR))
@@ -49,12 +57,13 @@ export async function extractArticle(url: string): Promise<ExtractedArticle> {
     accept: ARTICLE_ACCEPT,
   });
 
+  const [{ JSDOM, VirtualConsole }, { Readability }] = await loadDomLibs();
   const dom = new JSDOM(html.replace(NON_CONTENT_TAGS, ""), { url, virtualConsole: new VirtualConsole() });
   try {
     const { document } = dom.window;
     const imageUrl = readMetaImage(document, url);
     const parsed = new Readability(document).parse();
-    return { text: parsed?.content ? toParagraphText(parsed.content) : "", imageUrl };
+    return { text: parsed?.content ? toParagraphText(JSDOM, parsed.content) : "", imageUrl };
   } finally {
     dom.window.close();
   }
