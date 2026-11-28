@@ -22,6 +22,7 @@
     "@mozilla/readability": "^0.6.0",
     "@news-aggrigator/contracts": "workspace:*",
     "@news-aggrigator/env": "workspace:*",
+    "@vercel/functions": "^3.11.4",
     "better-auth": "^1.7.26",
     "bullmq": "^6.4.0",
     "cheerio": "^1.2.0",
@@ -48,6 +49,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
     "@repo/typescript-config": "workspace:*",
     "@types/compression": "^1.8.1",
     "@types/cors": "^2.8.19",

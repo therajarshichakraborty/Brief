@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:17-alpine
-    container_name: news-aggrigator-postgres
+    container_name: news-aggrigator
     restart: unless-stopped
     environment:
       POSTGRES_USER: news

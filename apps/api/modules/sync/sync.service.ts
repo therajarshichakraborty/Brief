@@ -1,13 +1,21 @@
 import type { SyncRun, SyncTrigger } from "@news-aggrigator/contracts";
-import { desc, eq } from "drizzle-orm";
+import { waitUntil } from "@vercel/functions";
+import { and, desc, eq, lt } from "drizzle-orm";
 import { db } from "../../db/client";
 import { type SyncRunRow, syncRuns } from "../../db/schema";
 import { runIngestion } from "../../ingestion/pipeline";
 import { logger } from "../../lib/logger";
 
 const STALE_AFTER_MS = 60 * 60 * 1000;
+// A run still "running" after this long belonged to a process that died (common on serverless).
+const ABANDONED_AFTER_MS = 15 * 60 * 1000;
 
-let activeRun: Promise<SyncRunRow> | null = null;
+interface ActiveSync {
+  run: SyncRunRow;
+  done: Promise<void>;
+}
+
+let activeSync: Promise<ActiveSync> | null = null;
 
 export function toSyncRunDto(row: SyncRunRow): SyncRun {
   return {
@@ -41,22 +49,50 @@ async function execute(run: SyncRunRow): Promise<void> {
   }
 }
 
-async function launch(trigger: SyncTrigger): Promise<SyncRunRow> {
+async function failAbandonedRuns(): Promise<void> {
+  await db
+    .update(syncRuns)
+    .set({ status: "failed", error: "Abandoned: run did not finish in time", finishedAt: new Date() })
+    .where(and(eq(syncRuns.status, "running"), lt(syncRuns.startedAt, new Date(Date.now() - ABANDONED_AFTER_MS))));
+}
+
+async function launch(trigger: SyncTrigger): Promise<ActiveSync> {
+  // Other instances (e.g. separate serverless functions) don't share memory, so the DB is the lock.
+  await failAbandonedRuns();
+  const [running] = await db.select().from(syncRuns).where(eq(syncRuns.status, "running")).limit(1);
+  if (running) return { run: running, done: Promise.resolve() };
+
   const [run] = await db.insert(syncRuns).values({ trigger }).returning();
   if (!run) throw new Error("Failed to record sync run");
 
-  void execute(run).finally(() => {
-    activeRun = null;
+  const done = execute(run).finally(() => {
+    activeSync = null;
   });
+  return { run, done };
+}
+
+function acquire(trigger: SyncTrigger): Promise<ActiveSync> {
+  activeSync ??= launch(trigger).catch((error: unknown) => {
+    activeSync = null;
+    throw error;
+  });
+  return activeSync;
+}
+
+/** Starts a sync in the background and returns its run record immediately. */
+export async function startSync(trigger: SyncTrigger): Promise<SyncRunRow> {
+  const { run, done } = await acquire(trigger);
+  // Keeps the serverless function alive until the sync finishes; no-op on a long-running server.
+  waitUntil(done);
   return run;
 }
 
-export function startSync(trigger: SyncTrigger): Promise<SyncRunRow> {
-  activeRun ??= launch(trigger).catch((error: unknown) => {
-    activeRun = null;
-    throw error;
-  });
-  return activeRun;
+/** Runs a sync to completion (used by the cron endpoint) and returns the final run record. */
+export async function runSync(trigger: SyncTrigger): Promise<SyncRunRow> {
+  const { run, done } = await acquire(trigger);
+  await done;
+  const [finished] = await db.select().from(syncRuns).where(eq(syncRuns.id, run.id)).limit(1);
+  return finished ?? run;
 }
 
 export async function getLatestSync(): Promise<SyncRunRow | null> {

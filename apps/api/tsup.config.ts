@@ -1,11 +1,15 @@
-import { defineConfig } from "tsup";
+import { defineConfig, type Options } from "tsup";
 
-export default defineConfig({
-  entry: ["server.ts"],
+const shared: Options = {
   format: ["esm"],
   platform: "node",
   target: "node24",
   clean: true,
   sourcemap: true,
   noExternal: [/^@news-aggrigator\//],
-});
+};
+
+export default defineConfig([
+  { ...shared, entry: ["server.ts"], outDir: "dist" },
+  { ...shared, entry: { index: "vercel-entry.ts" }, outDir: "build" },
+]);

@@ -8,6 +8,8 @@ const envSchema = z.object({
   BETTER_AUTH_URL: z.url(),
   WEB_ORIGIN: z.url(),
   SYNC_CRON: z.string().default("0 * * * *"),
+  CRON_SECRET: z.string().min(16).optional(),
+  DB_POOL_MAX: z.coerce.number().int().min(1).max(100).default(10),
   LOG_LEVEL: z.enum(["fatal", "error", "warn", "info", "debug", "trace"]).default("info"),
 });
 
