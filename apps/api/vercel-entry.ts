@@ -1,5 +1,5 @@
-// Entry point for Vercel. tsup bundles it to build/index.js, which Vercel's Express runtime serves.
-// The long-running server (server.ts) is not used there: no listener, no in-process cron.
-import { scaffoldApplication } from "./app";
+// Source of the Vercel bundle: tsup builds it to build/index.js, which ./index.js re-exports as the
+// function entrypoint. The long-running server (main.ts) is not used there: no listener, no in-process cron.
+import { scaffoldApplication } from "./create-app";
 
 export default scaffoldApplication();

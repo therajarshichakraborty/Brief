@@ -10,6 +10,6 @@ const shared: Options = {
 };
 
 export default defineConfig([
-  { ...shared, entry: ["server.ts"], outDir: "dist" },
+  { ...shared, entry: { server: "main.ts" }, outDir: "dist" },
   { ...shared, entry: { index: "vercel-entry.ts" }, outDir: "build" },
 ]);

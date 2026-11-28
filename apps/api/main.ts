@@ -1,7 +1,7 @@
 import "./config/load-env";
 import { createServer, type Server } from "node:http";
 import { env } from "@news-aggrigator/env";
-import { scaffoldApplication } from "./app";
+import { scaffoldApplication } from "./create-app";
 import { pool } from "./db/client";
 import { startSyncScheduler } from "./jobs/sync-scheduler";
 import { logger } from "./lib/logger";

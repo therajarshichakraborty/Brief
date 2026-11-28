@@ -7,7 +7,7 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "tsx watch server.ts",
+    "dev": "tsx watch main.ts",
     "build": "tsup",
     "start": "node dist/server.js",
     "check-types": "tsc --noEmit",
